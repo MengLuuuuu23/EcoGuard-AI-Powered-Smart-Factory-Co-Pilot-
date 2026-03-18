@@ -1,0 +1,64 @@
+{
+  "risk_rules": {
+    "High": {
+      "condition": "prob >= 0.7"
+    },
+    "Medium": {
+      "condition": "prob >= 0.3 and prob < 0.7"
+    },
+    "Low": {
+      "condition": "prob < 0.3"
+    }
+  },
+
+  "roi_rules": {
+    "healthy_threshold": 70,
+    "healthy_message": "Machine condition healthy"
+  },
+
+  "problems": {
+    "high_vibration": {
+      "condition": "health_score < 70",
+      "cause": "Mechanical imbalance or worn bearings",
+      "solution": "Inspect bearings, align rotating parts, lubricate components"
+    },
+    "power_loss": {
+      "condition": "energy_level == 'High'",
+      "cause": "Motor inefficiency or electrical issue",
+      "solution": "Check motor, inspect power supply, optimize load"
+    },
+    "normal_operation": {
+      "condition": "else",
+      "cause": "Machine operating normally",
+      "solution": "Continue monitoring"
+    }
+  },
+
+  "rules": [
+    {
+      "condition": "prob >= 0.7",
+      "decision": "Immediate Maintenance",
+      "reason": "Critical failure risk detected",
+      "problem": "Machine likely to fail soon",
+      "tariff_strategy": "Safety Priority",
+      "suggested_time": "Now"
+    },
+    {
+      "condition": "prob >= 0.4",
+      "decision": "Delay Maintenance",
+      "reason": "Moderate risk, can optimize cost",
+      "problem": "Performance degradation detected",
+      "tariff_strategy": "Off-Peak Optimization",
+      "suggested_time": "22:00-08:00 (Next Off-Peak Window)"
+      
+    },
+    {
+      "condition": "else",
+      "decision": "No Maintenance Needed",
+      "reason": "Machine operating normally",
+      "problem": "No critical issue",
+      "tariff_strategy": "Not Required",
+      "suggested_time": "Not Required"
+    }
+  ]
+}

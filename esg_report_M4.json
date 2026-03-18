@@ -1,0 +1,19 @@
+{
+    "machine_id": "M4",
+    "report_generated_time": "2026-03-18 14:17:11",
+    "bursa_malaysia_esg_statement": "This AI-driven predictive maintenance system improved operational energy efficiency and reduced estimated carbon emissions by 2.35 kg CO2. The optimization of electricity tariff scheduling and machine maintenance strategy supports Bursa Malaysia ESG disclosure requirements for sustainable industrial operations.",
+    "environmental_metrics": {
+        "energy_waste_detected_kwh": 4.9,
+        "carbon_emission_before_kg": 2.94,
+        "carbon_emission_after_kg": 0.59,
+        "carbon_reduction_kg": 2.35
+    },
+    "financial_impact": {
+        "estimated_energy_cost_saving_rm": 1.96
+    },
+    "ai_maintenance_decision": {
+        "decision": "No Maintenance Needed",
+        "tariff_strategy": "Not Required",
+        "current_tariff_period": "Not Applicable"
+    }
+}
