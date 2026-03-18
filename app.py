@@ -73,6 +73,31 @@ st.markdown("""
     --radius-sm: 4px;
 }
 
+.block-container {
+    padding-top: 3rem !important; 
+    padding-left: 3rem !important;
+    padding-right: 3rem !important;
+}
+
+h1 {
+    font-family: var(--font-main) !important;
+    font-size: 2.5rem !important; 
+    font-weight: 800 !important;
+    text-shadow: 0 0 12px rgba(0,240,255,0.4) !important;
+    margin-top: 0 !important; 
+    margin-bottom: 0.3rem !important;
+}
+
+h2 {
+    font-family: var(--font-main) !important;
+    font-size: 1.4rem !important; 
+    font-weight: 600 !important;
+    color: var(--neon-purple) !important;
+    text-shadow: 0 0 8px rgba(208,0,255,0.3) !important;
+    margin-top: 0 !important; 
+    margin-bottom: 0 !important;
+}
+            
 /* Global base styles */
 .stApp :not([data-testid="stHeader"]) :not([data-testid="stToolbar"]),
 .stApp :not([data-testid="stSidebar"]),
@@ -273,16 +298,24 @@ if logo:
     col1, col2 = st.columns([1, 4])
     with col1:
         # Vertically centred logo container
-        st.markdown('<div style="display: flex; align-items: center; height: 100%;">', unsafe_allow_html=True)
+        st.markdown('<div style="display: flex; align-items: center; height: 100%; padding-top: 70px;">', unsafe_allow_html=True)
         st.image(logo, width=180)
         st.markdown('</div>', unsafe_allow_html=True)
     with col2:
        
-        st.markdown('<div style="margin-top: -10px;">', unsafe_allow_html=True)
-        st.title("AI SMART FACTORY DASHBOARD")
+        st.markdown('<div>', unsafe_allow_html=True)
+        st.title("EcoGuard: AI-Powered Smart Factory Co-Pilot")
+        st.markdown('''
+        <div style="margin-left: 10px; line-height: 1.3; font-size: 20px; font-weight: normal; color: #fFFFFF;">   
+            <div>· Predictive Maintenance</div>    
+            <div>· Energy Optimization</div>
+            <div>· ESG Intelligence</div>
+        </div>
+        ''', unsafe_allow_html=True)
         st.markdown('</div>', unsafe_allow_html=True)
 else:
-    st.title("⚙️ AI SMART FACTORY DASHBOARD")
+    st.title("EcoGuard: AI-Powered Smart Factory Co-Pilot")
+    st.subheader("Predictive Maintenance · Energy Optimization · ESG Intelligence")
 
 st.markdown("<hr style='border:1px solid #333;'>", unsafe_allow_html=True)
 st.markdown("<hr style='border: 1px solid #333;'>", unsafe_allow_html=True)
